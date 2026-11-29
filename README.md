@@ -319,8 +319,8 @@
         <a href="https://wa.me/201012904298" width="250px">
                 <img width="250px" src="https://img.shields.io/badge/WhatsApp-Chat%20with%20me-071426?style=for-the-badge&logo=whatsapp&logoColor=38BDF8" alt="WhatsApp contact" />
         </a>
-        <a href="tel:+201012904298" width="250px">
-                <img width="250px" src="https://img.shields.io/badge/Phone-Call%20me-071426?style=for-the-badge" alt="Phone contact" />
+        <a href="tel:+201012904298" width="190px">
+                <img width="190px" src="https://img.shields.io/badge/Phone-Call%20me-071426?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzM4QkRGOCIgID4gPHBhdGggZD0iTTYuNiAxMC44YTE1LjEgMTUuMSAwIDAwNi42IDYuNmwyLjItMi4yYy4zLS4zLjctLjQgMS0uMiAxLjEuNCAyLjMuNiAzLjYuNi42IDAgMSAuNCAxIDFWMjBjMCAuNi0uNCAxLTEgMS05LjQgMC0xNy03LjYtMTctMTcgMC0uNi40LTEgMS0xaDMuNWMuNiAwIDEgLjQgMSAxIDAgMS4zLjIgMi41LjYgMy42LjEuMyAwIC43LS4yIDFsLTIuMyAyLjJ6IiAvPjwvc3ZnID4=" alt="Phone contact" />
         </a>
         <a href="mailto:example@example.com" width="250px">
                 <img width="250px" src="https://img.shields.io/badge/Email-Send%20email-071426?style=for-the-badge&logo=gmail&logoColor=38BDF8" alt="Email contact" />
