@@ -66,10 +66,10 @@
                         <br>
                         <h3>Kaffa project</h3>
                         <a href="https://github.com/tarouqa7med/Kaffa">
-                                <img width="100px" src="./assests/source-code.gif" />
+                                <img width="100px" src="./assests/source-code.png" />
                         </a>
                         <a href="https://tarouqa7med.github.io/Kaffa">
-                                <img width="100px" src="./assests/demo.gif" />
+                                <img width="100px" src="./assests/demo.png" />
                         </a>
                 </td>
         </tr>
@@ -82,10 +82,10 @@
                         <br>
                         <h3>GYM-Plus project with New Design</h3>
                         <a href="https://github.com/tarouqa7med/GYM-Plus_New-Design">
-                                <img width="100px" src="./assests/source-code.gif" />
+                                <img width="100px" src="./assests/source-code.png" />
                         </a>
                         <a href="https://tarouqa7med.github.io/GYM-Plus_New-Design">
-                                <img width="100px" src="./assests/demo.gif" />
+                                <img width="100px" src="./assests/demo.png" />
                         </a>
                 </td>
         </tr>
@@ -98,10 +98,10 @@
                         <br>
                         <h3>GYM-Plus project</h3>
                         <a href="https://github.com/tarouqa7med/GYM-Plus">
-                                <img width="100px" src="./assests/source-code.gif" />
+                                <img width="100px" src="./assests/source-code.png" />
                         </a>
                         <a href="https://tarouqa7med.github.io/GYM-Plus">
-                                <img width="100px" src="./assests/demo.gif" />
+                                <img width="100px" src="./assests/demo.png" />
                         </a>
                 </td>
         </tr>
@@ -114,10 +114,10 @@
                         <br>
                         <h3>Fokir project</h3>
                         <a href="https://github.com/tarouqa7med/Fokir">
-                                <img width="100px" src="./assests/source-code.gif" />
+                                <img width="100px" src="./assests/source-code.png" />
                         </a>
                         <a href="https://tarouqa7med.github.io/Fokir">
-                                <img width="100px" src="./assests/demo.gif" />
+                                <img width="100px" src="./assests/demo.png" />
                         </a>
                 </td>
         </tr>
@@ -130,10 +130,10 @@
                         <br>
                         <h3>Nike project</h3>
                         <a href="https://github.com/tarouqa7med/Nike">
-                                <img width="100px" src="./assests/source-code.gif" />
+                                <img width="100px" src="./assests/source-code.png" />
                         </a>
                         <a href="https://tarouqa7med.github.io/Nike">
-                                <img width="100px" src="./assests/demo.gif" />
+                                <img width="100px" src="./assests/demo.png" />
                         </a>
                 </td>
         </tr>
@@ -146,10 +146,10 @@
                         <br>
                         <h3>Delici project</h3>
                         <a href="https://github.com/tarouqa7med/Delici">
-                                <img width="100px" src="./assests/source-code.gif" />
+                                <img width="100px" src="./assests/source-code.png" />
                         </a>
                         <a href="https://tarouqa7med.github.io/Delici">
-                                <img width="100px" src="./assests/demo.gif" />
+                                <img width="100px" src="./assests/demo.png" />
                         </a>
                 </td>
         </tr>
@@ -162,10 +162,10 @@
                         <br>
                         <h3>Dine Out project</h3>
                         <a href="https://github.com/tarouqa7med/Dine_Out">
-                                <img width="100px" src="./assests/source-code.gif" />
+                                <img width="100px" src="./assests/source-code.png" />
                         </a>
                         <a href="https://tarouqa7med.github.io/Dine_Out">
-                                <img width="100px" src="./assests/demo.gif" />
+                                <img width="100px" src="./assests/demo.png" />
                         </a>
                 </td>
         </tr>
@@ -178,10 +178,10 @@
                         <br>
                         <h3>Gallery project with Angular</h3>
                         <a href="https://github.com/tarouqa7med/Gallery_Angular">
-                                <img width="100px" src="./assests/source-code.gif" />
+                                <img width="100px" src="./assests/source-code.png" />
                         </a>
                         <a href="https://tarouqa7med.github.io/Gallery_Angular">
-                                <img width="100px" src="./assests/demo.gif" />
+                                <img width="100px" src="./assests/demo.png" />
                         </a>
                 </td>
         </tr>
@@ -194,10 +194,10 @@
                         <br>
                         <h3>Burger project with Angular</h3>
                         <a href="https://github.com/tarouqa7med/Burger_Angular">
-                                <img width="100px" src="./assests/source-code.gif" />
+                                <img width="100px" src="./assests/source-code.png" />
                         </a>
                         <a href="https://tarouqa7med.github.io/Burger_Angular">
-                                <img width="100px" src="./assests/demo.gif" />
+                                <img width="100px" src="./assests/demo.png" />
                         </a>
                 </td>
         </tr>
@@ -210,10 +210,10 @@
                         <br>
                         <h3>MOVIXA project</h3>
                         <a href="https://github.com/tarouqa7med/MOVIXA">
-                                <img width="100px" src="./assests/source-code.gif" />
+                                <img width="100px" src="./assests/source-code.png" />
                         </a>
                         <a href="https://tarouqa7med.github.io/MOVIXA">
-                                <img width="100px" src="./assests/demo.gif" />
+                                <img width="100px" src="./assests/demo.png" />
                         </a>
                 </td>
         </tr> -->
@@ -226,10 +226,10 @@
                         <br>
                         <h3>TM_News project</h3>
                         <a href="https://github.com/tarouqa7med/TM_News">
-                                <img width="100px" src="./assests/source-code.gif" />
+                                <img width="100px" src="./assests/source-code.png" />
                         </a>
                         <a href="https://tarouqa7med.github.io/TM_News">
-                                <img width="100px" src="./assests/demo.gif" />
+                                <img width="100px" src="./assests/demo.png" />
                         </a>
                 </td>
         </tr>
@@ -242,10 +242,10 @@
                         <br>
                         <h3>Eggs Game project</h3>
                         <a href="https://github.com/tarouqa7med/Eggs_Game">
-                                <img width="100px" src="./assests/source-code.gif" />
+                                <img width="100px" src="./assests/source-code.png" />
                         </a>
                         <a href="https://tarouqa7med.github.io/Eggs_Game">
-                                <img width="100px" src="./assests/demo.gif" />
+                                <img width="100px" src="./assests/demo.png" />
                         </a>
                 </td>
         </tr> -->
@@ -258,10 +258,10 @@
                         <br>
                         <h3>L10N House project</h3>
                         <a href="https://github.com/tarouqa7med/L10N_House">
-                                <img width="100px" src="./assests/source-code.gif" />
+                                <img width="100px" src="./assests/source-code.png" />
                         </a>
                         <a href="https://tarouqa7med.github.io/L10N_House">
-                                <img width="100px" src="./assests/demo.gif" />
+                                <img width="100px" src="./assests/demo.png" />
                         </a>
                 </td>
         </tr>
@@ -274,10 +274,10 @@
                         <br>
                         <h3>Gallery project</h3>
                         <a href="https://github.com/tarouqa7med/Gallery">
-                                <img width="100px" src="./assests/source-code.gif" />
+                                <img width="100px" src="./assests/source-code.png" />
                         </a>
                         <a href="https://tarouqa7med.github.io/Gallery">
-                                <img width="100px" src="./assests/demo.gif" />
+                                <img width="100px" src="./assests/demo.png" />
                         </a>
                 </td>
         </tr>
@@ -290,10 +290,10 @@
                         <br>
                         <h3>Burger project</h3>
                         <a href="https://github.com/tarouqa7med/Burger">
-                                <img width="100px" src="./assests/source-code.gif" />
+                                <img width="100px" src="./assests/source-code.png" />
                         </a>
                         <a href="https://tarouqa7med.github.io/Burger">
-                                <img width="100px" src="./assests/demo.gif" />
+                                <img width="100px" src="./assests/demo.png" />
                         </a>
                 </td>
         </tr>
