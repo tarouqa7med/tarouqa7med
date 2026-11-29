@@ -1,0 +1,13 @@
+@font-face {font-family: dubai;src: url("DUBAI.woff2");}
+
+body {height: 90vh;display: flex;justify-content: center;align-items: center;flex-direction: column;color: white;font-weight: normal;}
+
+div {width: 420px;height: 35px;display: flex;font-family: Playwrite AU SA;font-size: 10px;font-weight: bolder;letter-spacing: 3px;margin-bottom: 10PX;}
+
+span {height: 100%;}
+
+.q1 {width: 55%;background-color: #505050;display: flex;justify-content: center;align-items: center;}
+
+.q2 {width: 100%;background-color: #071525;display: flex;justify-content: center;align-items: center;}
+
+i {color: #3db8ec;margin-right: 4px;font-size: 16px;filter: drop-shadow(0 0 1px);}
