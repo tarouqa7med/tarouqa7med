@@ -60,6 +60,118 @@
         <tr>
                 <td align="center">
                         <br>
+                        <a href="https://tarouqa7med.github.io/Kaffa">
+                                <img width="100%" src="./assests/projects_gif/kaffa.gif?title=built+this+in+48h&amp;sub=open+source+%E2%9C%85&amp;user=cooldev&amp;skills=TypeScript,React,Node.js,AI&amp;img=https%3A%2F%2Fimg.youtube.com%2Fvi%2FDHjqpvDnNGE%2Fmaxresdefault.jpg" />
+                        </a>
+                        <br>
+                        <h3>Kaffa project</h3>
+                        <a href="https://github.com/tarouqa7med/Kaffa">
+                                <img width="100px" src="./assests/source-code.gif" />
+                        </a>
+                        <a href="https://tarouqa7med.github.io/Kaffa">
+                                <img width="100px" src="./assests/demo.gif" />
+                        </a>
+                </td>
+        </tr>
+        <tr>
+                <td align="center">
+                        <br>
+                        <a href="https://tarouqa7med.github.io/GYM-Plus_New-Design">
+                                <img width="100%" src="./assests/projects_gif/gym-plus_new-design.gif?title=built+this+in+48h&amp;sub=open+source+%E2%9C%85&amp;user=cooldev&amp;skills=TypeScript,React,Node.js,AI&amp;img=https%3A%2F%2Fimg.youtube.com%2Fvi%2FDHjqpvDnNGE%2Fmaxresdefault.jpg" />
+                        </a>
+                        <br>
+                        <h3>GYM-Plus project with New Design</h3>
+                        <a href="https://github.com/tarouqa7med/GYM-Plus_New-Design">
+                                <img width="100px" src="./assests/source-code.gif" />
+                        </a>
+                        <a href="https://tarouqa7med.github.io/GYM-Plus_New-Design">
+                                <img width="100px" src="./assests/demo.gif" />
+                        </a>
+                </td>
+        </tr>
+        <tr>
+                <td align="center">
+                        <br>
+                        <a href="https://tarouqa7med.github.io/GYM-Plus">
+                                <img width="100%" src="./assests/projects_gif/gym-plus.gif?title=built+this+in+48h&amp;sub=open+source+%E2%9C%85&amp;user=cooldev&amp;skills=TypeScript,React,Node.js,AI&amp;img=https%3A%2F%2Fimg.youtube.com%2Fvi%2FDHjqpvDnNGE%2Fmaxresdefault.jpg" />
+                        </a>
+                        <br>
+                        <h3>GYM-Plus project</h3>
+                        <a href="https://github.com/tarouqa7med/GYM-Plus">
+                                <img width="100px" src="./assests/source-code.gif" />
+                        </a>
+                        <a href="https://tarouqa7med.github.io/GYM-Plus">
+                                <img width="100px" src="./assests/demo.gif" />
+                        </a>
+                </td>
+        </tr>
+        <tr>
+                <td align="center">
+                        <br>
+                        <a href="https://tarouqa7med.github.io/Fokir">
+                                <img width="100%" src="./assests/projects_gif/fokir.gif?title=built+this+in+48h&amp;sub=open+source+%E2%9C%85&amp;user=cooldev&amp;skills=TypeScript,React,Node.js,AI&amp;img=https%3A%2F%2Fimg.youtube.com%2Fvi%2FDHjqpvDnNGE%2Fmaxresdefault.jpg" />
+                        </a>
+                        <br>
+                        <h3>Fokir project</h3>
+                        <a href="https://github.com/tarouqa7med/Fokir">
+                                <img width="100px" src="./assests/source-code.gif" />
+                        </a>
+                        <a href="https://tarouqa7med.github.io/Fokir">
+                                <img width="100px" src="./assests/demo.gif" />
+                        </a>
+                </td>
+        </tr>
+        <tr>
+                <td align="center">
+                        <br>
+                        <a href="https://tarouqa7med.github.io/Nike">
+                                <img width="100%" src="./assests/projects_gif/nike.gif?title=built+this+in+48h&amp;sub=open+source+%E2%9C%85&amp;user=cooldev&amp;skills=TypeScript,React,Node.js,AI&amp;img=https%3A%2F%2Fimg.youtube.com%2Fvi%2FDHjqpvDnNGE%2Fmaxresdefault.jpg" />
+                        </a>
+                        <br>
+                        <h3>Nike project</h3>
+                        <a href="https://github.com/tarouqa7med/Nike">
+                                <img width="100px" src="./assests/source-code.gif" />
+                        </a>
+                        <a href="https://tarouqa7med.github.io/Nike">
+                                <img width="100px" src="./assests/demo.gif" />
+                        </a>
+                </td>
+        </tr>
+        <tr>
+                <td align="center">
+                        <br>
+                        <a href="https://tarouqa7med.github.io/Delici">
+                                <img width="100%" src="./assests/projects_gif/delici.gif?title=just+shipped+v2.0&amp;sub=open+source+now+%F0%9F%9A%80&amp;user=cooldev&amp;skills=TypeScript,React,Next.js,Open+Source&amp;img=https%3A%2F%2Fimg.youtube.com%2Fvi%2FzQnBQ4tB3ZA%2Fmaxresdefault.jpg" />
+                        </a>
+                        <br>
+                        <h3>Delici project</h3>
+                        <a href="https://github.com/tarouqa7med/Delici">
+                                <img width="100px" src="./assests/source-code.gif" />
+                        </a>
+                        <a href="https://tarouqa7med.github.io/Delici">
+                                <img width="100px" src="./assests/demo.gif" />
+                        </a>
+                </td>
+        </tr>
+        <tr>
+                <td align="center">
+                        <br>
+                        <a href="https://tarouqa7med.github.io/Dine_Out">
+                                <img width="100%" src="./assests/projects_gif/dine_out.gif?title=built+this+in+48h&amp;sub=open+source+%E2%9C%85&amp;user=cooldev&amp;skills=TypeScript,React,Node.js,AI&amp;img=https%3A%2F%2Fimg.youtube.com%2Fvi%2FDHjqpvDnNGE%2Fmaxresdefault.jpg" />
+                        </a>
+                        <br>
+                        <h3>Dine Out project</h3>
+                        <a href="https://github.com/tarouqa7med/Dine_Out">
+                                <img width="100px" src="./assests/source-code.gif" />
+                        </a>
+                        <a href="https://tarouqa7med.github.io/Dine_Out">
+                                <img width="100px" src="./assests/demo.gif" />
+                        </a>
+                </td>
+        </tr>
+        <tr>
+                <td align="center">
+                        <br>
                         <a href="https://tarouqa7med.github.io/Gallery_Angular">
                                 <img width="100%" src="./assests/projects_gif/gallery_angular.gif?title=just+shipped+v2.0&amp;sub=open+source+now+%F0%9F%9A%80&amp;user=cooldev&amp;skills=TypeScript,React,Next.js,Open+Source&amp;img=https%3A%2F%2Fimg.youtube.com%2Fvi%2FzQnBQ4tB3ZA%2Fmaxresdefault.jpg" />
                         </a>
@@ -156,38 +268,6 @@
         <tr>
                 <td align="center">
                         <br>
-                        <a href="https://tarouqa7med.github.io/Delici">
-                                <img width="100%" src="./assests/projects_gif/delici.gif?title=just+shipped+v2.0&amp;sub=open+source+now+%F0%9F%9A%80&amp;user=cooldev&amp;skills=TypeScript,React,Next.js,Open+Source&amp;img=https%3A%2F%2Fimg.youtube.com%2Fvi%2FzQnBQ4tB3ZA%2Fmaxresdefault.jpg" />
-                        </a>
-                        <br>
-                        <h3>Delici project</h3>
-                        <a href="https://github.com/tarouqa7med/Delici">
-                                <img width="100px" src="./assests/source-code.gif" />
-                        </a>
-                        <a href="https://tarouqa7med.github.io/Delici">
-                                <img width="100px" src="./assests/demo.gif" />
-                        </a>
-                </td>
-        </tr>
-        <tr>
-                <td align="center">
-                        <br>
-                        <a href="https://tarouqa7med.github.io/Nike">
-                                <img width="100%" src="./assests/projects_gif/nike.gif?title=built+this+in+48h&amp;sub=open+source+%E2%9C%85&amp;user=cooldev&amp;skills=TypeScript,React,Node.js,AI&amp;img=https%3A%2F%2Fimg.youtube.com%2Fvi%2FDHjqpvDnNGE%2Fmaxresdefault.jpg" />
-                        </a>
-                        <br>
-                        <h3>Nike project</h3>
-                        <a href="https://github.com/tarouqa7med/Nike">
-                                <img width="100px" src="./assests/source-code.gif" />
-                        </a>
-                        <a href="https://tarouqa7med.github.io/Nike">
-                                <img width="100px" src="./assests/demo.gif" />
-                        </a>
-                </td>
-        </tr>
-        <tr>
-                <td align="center">
-                        <br>
                         <a href="https://tarouqa7med.github.io/Gallery">
                                 <img width="100%" src="./assests/projects_gif/gallery.gif?title=built+this+in+48h&amp;sub=open+source+%E2%9C%85&amp;user=cooldev&amp;skills=TypeScript,React,Node.js,AI&amp;img=https%3A%2F%2Fimg.youtube.com%2Fvi%2FDHjqpvDnNGE%2Fmaxresdefault.jpg" />
                         </a>
@@ -197,86 +277,6 @@
                                 <img width="100px" src="./assests/source-code.gif" />
                         </a>
                         <a href="https://tarouqa7med.github.io/Gallery">
-                                <img width="100px" src="./assests/demo.gif" />
-                        </a>
-                </td>
-        </tr>
-        <tr>
-                <td align="center">
-                        <br>
-                        <a href="https://tarouqa7med.github.io/Dine_Out">
-                                <img width="100%" src="./assests/projects_gif/dine_out.gif?title=built+this+in+48h&amp;sub=open+source+%E2%9C%85&amp;user=cooldev&amp;skills=TypeScript,React,Node.js,AI&amp;img=https%3A%2F%2Fimg.youtube.com%2Fvi%2FDHjqpvDnNGE%2Fmaxresdefault.jpg" />
-                        </a>
-                        <br>
-                        <h3>Dine Out project</h3>
-                        <a href="https://github.com/tarouqa7med/Dine_Out">
-                                <img width="100px" src="./assests/source-code.gif" />
-                        </a>
-                        <a href="https://tarouqa7med.github.io/Dine_Out">
-                                <img width="100px" src="./assests/demo.gif" />
-                        </a>
-                </td>
-        </tr>
-        <tr>
-                <td align="center">
-                        <br>
-                        <a href="https://tarouqa7med.github.io/Kaffa">
-                                <img width="100%" src="./assests/projects_gif/kaffa.gif?title=built+this+in+48h&amp;sub=open+source+%E2%9C%85&amp;user=cooldev&amp;skills=TypeScript,React,Node.js,AI&amp;img=https%3A%2F%2Fimg.youtube.com%2Fvi%2FDHjqpvDnNGE%2Fmaxresdefault.jpg" />
-                        </a>
-                        <br>
-                        <h3>Kaffa project</h3>
-                        <a href="https://github.com/tarouqa7med/Kaffa">
-                                <img width="100px" src="./assests/source-code.gif" />
-                        </a>
-                        <a href="https://tarouqa7med.github.io/Kaffa">
-                                <img width="100px" src="./assests/demo.gif" />
-                        </a>
-                </td>
-        </tr>
-        <tr>
-                <td align="center">
-                        <br>
-                        <a href="https://tarouqa7med.github.io/GYM-Plus_New-Design">
-                                <img width="100%" src="./assests/projects_gif/gym-plus_new-design.gif?title=built+this+in+48h&amp;sub=open+source+%E2%9C%85&amp;user=cooldev&amp;skills=TypeScript,React,Node.js,AI&amp;img=https%3A%2F%2Fimg.youtube.com%2Fvi%2FDHjqpvDnNGE%2Fmaxresdefault.jpg" />
-                        </a>
-                        <br>
-                        <h3>GYM-Plus project with New Design</h3>
-                        <a href="https://github.com/tarouqa7med/GYM-Plus_New-Design">
-                                <img width="100px" src="./assests/source-code.gif" />
-                        </a>
-                        <a href="https://tarouqa7med.github.io/GYM-Plus_New-Design">
-                                <img width="100px" src="./assests/demo.gif" />
-                        </a>
-                </td>
-        </tr>
-        <tr>
-                <td align="center">
-                        <br>
-                        <a href="https://tarouqa7med.github.io/GYM-Plus">
-                                <img width="100%" src="./assests/projects_gif/gym-plus.gif?title=built+this+in+48h&amp;sub=open+source+%E2%9C%85&amp;user=cooldev&amp;skills=TypeScript,React,Node.js,AI&amp;img=https%3A%2F%2Fimg.youtube.com%2Fvi%2FDHjqpvDnNGE%2Fmaxresdefault.jpg" />
-                        </a>
-                        <br>
-                        <h3>GYM-Plus project</h3>
-                        <a href="https://github.com/tarouqa7med/GYM-Plus">
-                                <img width="100px" src="./assests/source-code.gif" />
-                        </a>
-                        <a href="https://tarouqa7med.github.io/GYM-Plus">
-                                <img width="100px" src="./assests/demo.gif" />
-                        </a>
-                </td>
-        </tr>
-        <tr>
-                <td align="center">
-                        <br>
-                        <a href="https://tarouqa7med.github.io/Fokir">
-                                <img width="100%" src="./assests/projects_gif/fokir.gif?title=built+this+in+48h&amp;sub=open+source+%E2%9C%85&amp;user=cooldev&amp;skills=TypeScript,React,Node.js,AI&amp;img=https%3A%2F%2Fimg.youtube.com%2Fvi%2FDHjqpvDnNGE%2Fmaxresdefault.jpg" />
-                        </a>
-                        <br>
-                        <h3>Fokir project</h3>
-                        <a href="https://github.com/tarouqa7med/Fokir">
-                                <img width="100px" src="./assests/source-code.gif" />
-                        </a>
-                        <a href="https://tarouqa7med.github.io/Fokir">
                                 <img width="100px" src="./assests/demo.gif" />
                         </a>
                 </td>
