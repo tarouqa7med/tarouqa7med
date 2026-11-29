@@ -53,7 +53,7 @@
 
 <div align="center">
         <h1>My top projects with their source code & demo</h1>
-        <h5>-x-{{{ LATEST --->>> OLDEST }}}-x-</h3>
+        <h5>LATEST --->>> OLDEST</h3>
 </div>
 
 <table align="center">
