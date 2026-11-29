@@ -61,7 +61,7 @@
                 <td align="center">
                         <br>
                         <a href="https://tarouqa7med.github.io/Kaffa">
-                                <img width="100%" src="./assests/projects_gif/kaffa.gif?title=built+this+in+48h&amp;sub=open+source+%E2%9C%85&amp;user=cooldev&amp;skills=TypeScript,React,Node.js,AI&amp;img=https%3A%2F%2Fimg.youtube.com%2Fvi%2FDHjqpvDnNGE%2Fmaxresdefault.jpg" />
+                                <img width="100%" src="./assests/projects_gif/pics/kaffa.gif?title=built+this+in+48h&amp;sub=open+source+%E2%9C%85&amp;user=cooldev&amp;skills=TypeScript,React,Node.js,AI&amp;img=https%3A%2F%2Fimg.youtube.com%2Fvi%2FDHjqpvDnNGE%2Fmaxresdefault.jpg" />
                         </a>
                         <br>
                         <h3>Kaffa project</h3>
@@ -77,7 +77,7 @@
                 <td align="center">
                         <br>
                         <a href="https://tarouqa7med.github.io/GYM-Plus_New-Design">
-                                <img width="100%" src="./assests/projects_gif/gym-plus_new-design.gif?title=built+this+in+48h&amp;sub=open+source+%E2%9C%85&amp;user=cooldev&amp;skills=TypeScript,React,Node.js,AI&amp;img=https%3A%2F%2Fimg.youtube.com%2Fvi%2FDHjqpvDnNGE%2Fmaxresdefault.jpg" />
+                                <img width="100%" src="./assests/projects_gif/pics/gym-plus_new-design.gif?title=built+this+in+48h&amp;sub=open+source+%E2%9C%85&amp;user=cooldev&amp;skills=TypeScript,React,Node.js,AI&amp;img=https%3A%2F%2Fimg.youtube.com%2Fvi%2FDHjqpvDnNGE%2Fmaxresdefault.jpg" />
                         </a>
                         <br>
                         <h3>GYM-Plus project with New Design</h3>
@@ -93,7 +93,7 @@
                 <td align="center">
                         <br>
                         <a href="https://tarouqa7med.github.io/GYM-Plus">
-                                <img width="100%" src="./assests/projects_gif/gym-plus.gif?title=built+this+in+48h&amp;sub=open+source+%E2%9C%85&amp;user=cooldev&amp;skills=TypeScript,React,Node.js,AI&amp;img=https%3A%2F%2Fimg.youtube.com%2Fvi%2FDHjqpvDnNGE%2Fmaxresdefault.jpg" />
+                                <img width="100%" src="./assests/projects_gif/pics/gym-plus.gif?title=built+this+in+48h&amp;sub=open+source+%E2%9C%85&amp;user=cooldev&amp;skills=TypeScript,React,Node.js,AI&amp;img=https%3A%2F%2Fimg.youtube.com%2Fvi%2FDHjqpvDnNGE%2Fmaxresdefault.jpg" />
                         </a>
                         <br>
                         <h3>GYM-Plus project</h3>
@@ -109,7 +109,7 @@
                 <td align="center">
                         <br>
                         <a href="https://tarouqa7med.github.io/Fokir">
-                                <img width="100%" src="./assests/projects_gif/fokir.gif?title=built+this+in+48h&amp;sub=open+source+%E2%9C%85&amp;user=cooldev&amp;skills=TypeScript,React,Node.js,AI&amp;img=https%3A%2F%2Fimg.youtube.com%2Fvi%2FDHjqpvDnNGE%2Fmaxresdefault.jpg" />
+                                <img width="100%" src="./assests/projects_gif/pics/fokir.gif?title=built+this+in+48h&amp;sub=open+source+%E2%9C%85&amp;user=cooldev&amp;skills=TypeScript,React,Node.js,AI&amp;img=https%3A%2F%2Fimg.youtube.com%2Fvi%2FDHjqpvDnNGE%2Fmaxresdefault.jpg" />
                         </a>
                         <br>
                         <h3>Fokir project</h3>
@@ -125,7 +125,7 @@
                 <td align="center">
                         <br>
                         <a href="https://tarouqa7med.github.io/Nike">
-                                <img width="100%" src="./assests/projects_gif/nike.gif?title=built+this+in+48h&amp;sub=open+source+%E2%9C%85&amp;user=cooldev&amp;skills=TypeScript,React,Node.js,AI&amp;img=https%3A%2F%2Fimg.youtube.com%2Fvi%2FDHjqpvDnNGE%2Fmaxresdefault.jpg" />
+                                <img width="100%" src="./assests/projects_gif/pics/nike.gif?title=built+this+in+48h&amp;sub=open+source+%E2%9C%85&amp;user=cooldev&amp;skills=TypeScript,React,Node.js,AI&amp;img=https%3A%2F%2Fimg.youtube.com%2Fvi%2FDHjqpvDnNGE%2Fmaxresdefault.jpg" />
                         </a>
                         <br>
                         <h3>Nike project</h3>
@@ -141,7 +141,7 @@
                 <td align="center">
                         <br>
                         <a href="https://tarouqa7med.github.io/Delici">
-                                <img width="100%" src="./assests/projects_gif/delici.gif?title=just+shipped+v2.0&amp;sub=open+source+now+%F0%9F%9A%80&amp;user=cooldev&amp;skills=TypeScript,React,Next.js,Open+Source&amp;img=https%3A%2F%2Fimg.youtube.com%2Fvi%2FzQnBQ4tB3ZA%2Fmaxresdefault.jpg" />
+                                <img width="100%" src="./assests/projects_gif/pics/delici.gif?title=just+shipped+v2.0&amp;sub=open+source+now+%F0%9F%9A%80&amp;user=cooldev&amp;skills=TypeScript,React,Next.js,Open+Source&amp;img=https%3A%2F%2Fimg.youtube.com%2Fvi%2FzQnBQ4tB3ZA%2Fmaxresdefault.jpg" />
                         </a>
                         <br>
                         <h3>Delici project</h3>
@@ -157,7 +157,7 @@
                 <td align="center">
                         <br>
                         <a href="https://tarouqa7med.github.io/Dine_Out">
-                                <img width="100%" src="./assests/projects_gif/dine_out.gif?title=built+this+in+48h&amp;sub=open+source+%E2%9C%85&amp;user=cooldev&amp;skills=TypeScript,React,Node.js,AI&amp;img=https%3A%2F%2Fimg.youtube.com%2Fvi%2FDHjqpvDnNGE%2Fmaxresdefault.jpg" />
+                                <img width="100%" src="./assests/projects_gif/pics/dine_out.gif?title=built+this+in+48h&amp;sub=open+source+%E2%9C%85&amp;user=cooldev&amp;skills=TypeScript,React,Node.js,AI&amp;img=https%3A%2F%2Fimg.youtube.com%2Fvi%2FDHjqpvDnNGE%2Fmaxresdefault.jpg" />
                         </a>
                         <br>
                         <h3>Dine Out project</h3>
@@ -173,7 +173,7 @@
                 <td align="center">
                         <br>
                         <a href="https://tarouqa7med.github.io/Gallery_Angular">
-                                <img width="100%" src="./assests/projects_gif/gallery_angular.gif?title=just+shipped+v2.0&amp;sub=open+source+now+%F0%9F%9A%80&amp;user=cooldev&amp;skills=TypeScript,React,Next.js,Open+Source&amp;img=https%3A%2F%2Fimg.youtube.com%2Fvi%2FzQnBQ4tB3ZA%2Fmaxresdefault.jpg" />
+                                <img width="100%" src="./assests/projects_gif/pics/gallery_angular.gif?title=just+shipped+v2.0&amp;sub=open+source+now+%F0%9F%9A%80&amp;user=cooldev&amp;skills=TypeScript,React,Next.js,Open+Source&amp;img=https%3A%2F%2Fimg.youtube.com%2Fvi%2FzQnBQ4tB3ZA%2Fmaxresdefault.jpg" />
                         </a>
                         <br>
                         <h3>Gallery project with Angular</h3>
@@ -189,7 +189,7 @@
                 <td align="center">
                         <br>
                         <a href="https://tarouqa7med.github.io/Burger_Angular">
-                                <img width="100%" src="./assests/projects_gif/burger_angular.gif?title=built+this+in+48h&amp;sub=open+source+%E2%9C%85&amp;user=cooldev&amp;skills=TypeScript,React,Node.js,AI&amp;img=https%3A%2F%2Fimg.youtube.com%2Fvi%2FDHjqpvDnNGE%2Fmaxresdefault.jpg" />
+                                <img width="100%" src="./assests/projects_gif/pics/burger_angular.gif?title=built+this+in+48h&amp;sub=open+source+%E2%9C%85&amp;user=cooldev&amp;skills=TypeScript,React,Node.js,AI&amp;img=https%3A%2F%2Fimg.youtube.com%2Fvi%2FDHjqpvDnNGE%2Fmaxresdefault.jpg" />
                         </a>
                         <br>
                         <h3>Burger project with Angular</h3>
@@ -205,7 +205,7 @@
                 <td align="center">
                         <br>
                         <a href="https://tarouqa7med.github.io/MOVIXA">
-                                <img width="100%" src="./assests/projects_gif/movixa.gif?title=just+shipped+v2.0&amp;sub=open+source+now+%F0%9F%9A%80&amp;user=cooldev&amp;skills=TypeScript,React,Next.js,Open+Source&amp;img=https%3A%2F%2Fimg.youtube.com%2Fvi%2FzQnBQ4tB3ZA%2Fmaxresdefault.jpg" />
+                                <img width="100%" src="./assests/projects_gif/pics/movixa.gif?title=just+shipped+v2.0&amp;sub=open+source+now+%F0%9F%9A%80&amp;user=cooldev&amp;skills=TypeScript,React,Next.js,Open+Source&amp;img=https%3A%2F%2Fimg.youtube.com%2Fvi%2FzQnBQ4tB3ZA%2Fmaxresdefault.jpg" />
                         </a>
                         <br>
                         <h3>MOVIXA project</h3>
@@ -221,7 +221,7 @@
                 <td align="center">
                         <br>
                         <a href="https://tarouqa7med.github.io/TM_News">
-                                <img width="100%" src="./assests/projects_gif/tm_news.gif?title=built+this+in+48h&amp;sub=open+source+%E2%9C%85&amp;user=cooldev&amp;skills=TypeScript,React,Node.js,AI&amp;img=https%3A%2F%2Fimg.youtube.com%2Fvi%2FDHjqpvDnNGE%2Fmaxresdefault.jpg" />
+                                <img width="100%" src="./assests/projects_gif/pics/tm_news.gif?title=built+this+in+48h&amp;sub=open+source+%E2%9C%85&amp;user=cooldev&amp;skills=TypeScript,React,Node.js,AI&amp;img=https%3A%2F%2Fimg.youtube.com%2Fvi%2FDHjqpvDnNGE%2Fmaxresdefault.jpg" />
                         </a>
                         <br>
                         <h3>TM_News project</h3>
@@ -237,7 +237,7 @@
                 <td align="center">
                         <br>
                         <a href="https://tarouqa7med.github.io/Eggs_Game">
-                                <img width="100%" src="./assests/projects_gif/eggs_game.gif?title=built+this+in+48h&amp;sub=open+source+%E2%9C%85&amp;user=cooldev&amp;skills=TypeScript,React,Node.js,AI&amp;img=https%3A%2F%2Fimg.youtube.com%2Fvi%2FDHjqpvDnNGE%2Fmaxresdefault.jpg" />
+                                <img width="100%" src="./assests/projects_gif/pics/eggs_game.gif?title=built+this+in+48h&amp;sub=open+source+%E2%9C%85&amp;user=cooldev&amp;skills=TypeScript,React,Node.js,AI&amp;img=https%3A%2F%2Fimg.youtube.com%2Fvi%2FDHjqpvDnNGE%2Fmaxresdefault.jpg" />
                         </a>
                         <br>
                         <h3>Eggs Game project</h3>
@@ -253,7 +253,7 @@
                 <td align="center">
                         <br>
                         <a href="https://tarouqa7med.github.io/L10N_House">
-                                <img width="100%" src="./assests/projects_gif/l10nhouse.gif?title=just+shipped+v2.0&amp;sub=open+source+now+%F0%9F%9A%80&amp;user=cooldev&amp;skills=TypeScript,React,Next.js,Open+Source&amp;img=https%3A%2F%2Fimg.youtube.com%2Fvi%2FzQnBQ4tB3ZA%2Fmaxresdefault.jpg" />
+                                <img width="100%" src="./assests/projects_gif/pics/l10nhouse.gif?title=just+shipped+v2.0&amp;sub=open+source+now+%F0%9F%9A%80&amp;user=cooldev&amp;skills=TypeScript,React,Next.js,Open+Source&amp;img=https%3A%2F%2Fimg.youtube.com%2Fvi%2FzQnBQ4tB3ZA%2Fmaxresdefault.jpg" />
                         </a>
                         <br>
                         <h3>L10N House project</h3>
@@ -269,7 +269,7 @@
                 <td align="center">
                         <br>
                         <a href="https://tarouqa7med.github.io/Gallery">
-                                <img width="100%" src="./assests/projects_gif/gallery.gif?title=built+this+in+48h&amp;sub=open+source+%E2%9C%85&amp;user=cooldev&amp;skills=TypeScript,React,Node.js,AI&amp;img=https%3A%2F%2Fimg.youtube.com%2Fvi%2FDHjqpvDnNGE%2Fmaxresdefault.jpg" />
+                                <img width="100%" src="./assests/projects_gif/pics/gallery.gif?title=built+this+in+48h&amp;sub=open+source+%E2%9C%85&amp;user=cooldev&amp;skills=TypeScript,React,Node.js,AI&amp;img=https%3A%2F%2Fimg.youtube.com%2Fvi%2FDHjqpvDnNGE%2Fmaxresdefault.jpg" />
                         </a>
                         <br>
                         <h3>Gallery project</h3>
@@ -285,7 +285,7 @@
                 <td align="center">
                         <br>
                         <a href="https://tarouqa7med.github.io/Burger">
-                                <img width="100%" src="./assests/projects_gif/burger.gif?title=built+this+in+48h&amp;sub=open+source+%E2%9C%85&amp;user=cooldev&amp;skills=TypeScript,React,Node.js,AI&amp;img=https%3A%2F%2Fimg.youtube.com%2Fvi%2FDHjqpvDnNGE%2Fmaxresdefault.jpg" />
+                                <img width="100%" src="./assests/projects_gif/pics/burger.gif?title=built+this+in+48h&amp;sub=open+source+%E2%9C%85&amp;user=cooldev&amp;skills=TypeScript,React,Node.js,AI&amp;img=https%3A%2F%2Fimg.youtube.com%2Fvi%2FDHjqpvDnNGE%2Fmaxresdefault.jpg" />
                         </a>
                         <br>
                         <h3>Burger project</h3>
