@@ -302,28 +302,28 @@
 
 <div align="center">
         <h1>LET'S CONNECT</h1>
-        <a href="https://github.com/tarouqa7med">
-                <img src="./assests/myLinks/github.png" alt="GitHub profile" />
+        <a href="https://github.com/tarouqa7med" width="300px">
+                <img src="assests/myLinks/github.png" alt="GitHub profile" />
         </a>
-        <a href="https://www.linkedin.com/in/tarouqa7med/">
+        <a href="https://www.linkedin.com/in/tarouqa7med/" width="300px">
                 <img src="assests/myLinks/linkedin.png" alt="LinkedIn profile" />
         </a>
         <br>
-        <a href="https://www.facebook.com/tarouqa7med">
+        <a href="https://www.facebook.com/tarouqa7med" width="300px">
                 <img src="assests/myLinks/facebook.png" alt="Facebook profile" />
         </a>
-        <a href="https://www.instagram.com/t______m.98">
+        <a href="https://www.instagram.com/t______m.98" width="300px">
                 <img src="assests/myLinks/instagram.png" alt="Instagram profile" />
         </a>
         <br>
-        <a href="https://wa.me/201012904298">
+        <a href="https://wa.me/201012904298" width="300px">
                 <img src="assests/myLinks/whatsapp.png" alt="WhatsApp contact" />
         </a>
-        <a href="tel:+201012904298">
+        <a href="tel:+201012904298" width="300px">
                 <img src="assests/myLinks/mobile.png" alt="Phone contact" />
         </a>
         <br>
-        <a href="mailto:tariq.ahmed67006@gmail.com">
+        <a href="mailto:tariq.ahmed67006@gmail.com" width="300px">
                 <img src="assests/myLinks/email.png" alt="Email contact" />
 </a>
         <br><br>
